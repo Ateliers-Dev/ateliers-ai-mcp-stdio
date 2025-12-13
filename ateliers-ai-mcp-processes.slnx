@@ -6,11 +6,13 @@
   <Folder Name="/src/">
     <Project Path="src/Ateliers.Ai.Mcp.Processes.Claude/Ateliers.Ai.Mcp.Processes.Claude.csproj" Id="e5e7aab8-954e-4bfc-ba46-9dff747e591e" />
     <Project Path="src/Ateliers.Ai.Mcp.Processes.Copilot/Ateliers.Ai.Mcp.Processes.Copilot.csproj" Id="5cd81033-df8c-449b-91aa-111b3d3bfda0" />
+    <Project Path="src/Ateliers.Ai.Mcp.Processes.Cursor/Ateliers.Ai.Mcp.Processes.Cursor.csproj" Id="26588892-9e55-4182-a1c8-046b633ec755" />
     <Project Path="src/Ateliers.Ai.Mcp.Processes/Ateliers.Ai.Mcp.Processes.csproj" Id="6b889e0a-6e32-4f9b-896e-85f0166c8892" />
   </Folder>
   <Folder Name="/src/unit tests/">
     <Project Path="src/Ateliers.Ai.Mcp.Processes.Claude.UnitTests/Ateliers.Ai.Mcp.Processes.Claude.UnitTests.csproj" Id="7db9c56d-b72a-4ad8-a7cf-521236ee74f7" />
     <Project Path="src/Ateliers.Ai.Mcp.Processes.Copilot.UnitTests/Ateliers.Ai.Mcp.Processes.Copilot.UnitTests.csproj" Id="aba19c1c-063d-44d4-baa5-025979bd0315" />
+    <Project Path="src/Ateliers.Ai.Mcp.Processes.Cursor.UnitTests/Ateliers.Ai.Mcp.Processes.Cursor.UnitTests.csproj" Id="0ba95338-9127-45b9-8e3f-f6a5b49d1aeb" />
     <Project Path="src/Ateliers.Ai.Mcp.Processes.UnitTests/Ateliers.Ai.Mcp.Processes.UnitTests.csproj" Id="d4694990-39f7-4aa5-8a08-345897dcd6c6" />
   </Folder>
 </Solution>
