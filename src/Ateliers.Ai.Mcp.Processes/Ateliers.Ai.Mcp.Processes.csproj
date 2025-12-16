@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Ateliers.Ai.Mcp.Core" Version="0.1.1" />
+  </ItemGroup>
+
 </Project>
