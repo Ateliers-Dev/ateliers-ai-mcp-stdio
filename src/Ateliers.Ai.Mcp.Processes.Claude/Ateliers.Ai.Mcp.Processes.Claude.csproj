@@ -11,4 +11,8 @@
     <ProjectReference Include="..\Ateliers.Ai.Mcp.Processes\Ateliers.Ai.Mcp.Processes.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Ateliers.Ai.Mcp.Tools.Notion" Version="0.1.0" />
+  </ItemGroup>
+
 </Project>

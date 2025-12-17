@@ -8,6 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Ateliers.Ai.Mcp.Tools.Notion" Version="0.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Ateliers.Ai.Mcp.Processes\Ateliers.Ai.Mcp.Processes.csproj" />
   </ItemGroup>
 
