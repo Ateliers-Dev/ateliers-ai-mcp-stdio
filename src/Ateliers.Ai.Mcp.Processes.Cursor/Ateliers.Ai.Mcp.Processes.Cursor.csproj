@@ -9,6 +9,8 @@
 
   <ItemGroup>
     <PackageReference Include="Ateliers.Ai.Mcp.Tools.Notion" Version="0.1.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.1" />
   </ItemGroup>
 
   <ItemGroup>
