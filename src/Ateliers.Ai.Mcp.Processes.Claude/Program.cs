@@ -1,4 +1,6 @@
-﻿using Ateliers.Ai.Mcp.Services.Notion;
+﻿using Ateliers.Ai.Mcp.Processes.Claude;
+using Ateliers.Ai.Mcp.Services.GenericModels;
+using Ateliers.Ai.Mcp.Services.Notion;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -25,6 +27,9 @@ builder.Configuration.Sources.Clear();
 
 // メモリキャッシュを追加
 builder.Services.AddMemoryCache();
+
+// NotionSettingsをシングルトンとして登録
+builder.Services.AddSingleton<NotionSettings>();
 
 // Serviceをシングルトンとして登録
 builder.Services.AddSingleton<NotionTasksService>();
