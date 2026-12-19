@@ -16,10 +16,9 @@ Claude、GitHub Copilot、Cursor向けのAteliers MCPサーバー実装です。
 
 ## RestoreとBuild
 
-.NET 10 SDKが必要です。Ateliersの依存パッケージは公開Cloudflare R2 feedから認証なしで取得します。RepositoryのNuGet.Configにfeed URLを設定済みです。
+.NET 10 SDKが必要です。Ateliersの依存パッケージは公開Cloudflare R2 feedから認証なしで取得します。RepositoryのNuGet.Configに公開feed URLを設定済みのため、clone後に追加設定なしで復元できます。
 
 ```powershell
-$env:FEED_PUBLIC_BASE_URI = 'https://<public-feed-base-uri>/'
 dotnet restore ateliers-ai-mcp-stdio.slnx --configfile NuGet.Config
 dotnet build ateliers-ai-mcp-stdio.slnx --configuration Release --no-restore
 ```
