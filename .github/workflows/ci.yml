@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
-      - name: Restore dependencies from R2 and NuGet.org
+      - name: Restore dependencies from public R2 feed and NuGet.org
         env:
           FEED_PUBLIC_BASE_URI: ${{ secrets.NUGET_FEED_R2_PUBLIC_BASE_URI }}
         run: |
