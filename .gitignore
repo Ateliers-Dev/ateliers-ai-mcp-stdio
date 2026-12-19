@@ -115,3 +115,4 @@ appsettings.*.json
 # MCP generated notes (user data)
 notes/
 *.backup
+publish/

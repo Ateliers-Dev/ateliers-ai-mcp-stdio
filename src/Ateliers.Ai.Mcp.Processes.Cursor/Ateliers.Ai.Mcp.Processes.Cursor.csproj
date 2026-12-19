@@ -8,9 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Ateliers.Ai.Mcp.Tools.Notion" Version="0.1.0" />
-    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.1" />
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.1" />
+    <PackageReference Include="Ateliers.Ai.Mcp.Services.Notion" Version="0.3.0-alpha.1" />
+    <PackageReference Include="Ateliers.Ai.Mcp.Tools.Notion" Version="0.2.2-alpha.1" />
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2" />
   </ItemGroup>
 
   <ItemGroup>

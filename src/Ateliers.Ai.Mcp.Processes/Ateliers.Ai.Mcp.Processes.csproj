@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Ateliers.Ai.Mcp.Core" Version="0.1.1" />
+    <PackageReference Include="Ateliers.Ai.Mcp.Core" Version="0.3.1-alpha.1" />
   </ItemGroup>
 
 </Project>
