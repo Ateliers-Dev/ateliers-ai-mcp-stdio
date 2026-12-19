@@ -27,10 +27,6 @@ jobs:
         with:
           dotnet-version: ${{ env.DOTNET_VERSION }}
       - name: Restore dependencies from public R2 feed and NuGet.org
-        env:
-          FEED_PUBLIC_BASE_URI: ${{ secrets.NUGET_FEED_R2_PUBLIC_BASE_URI }}
-        run: |
-          [[ "$FEED_PUBLIC_BASE_URI" == https://*/ ]] || { echo "::error::NUGET_FEED_R2_PUBLIC_BASE_URI is missing or invalid"; exit 1; }
-          dotnet restore ateliers-ai-mcp-stdio.slnx --configfile NuGet.Config
+        run: dotnet restore ateliers-ai-mcp-stdio.slnx --configfile NuGet.Config
       - name: Build solution
         run: dotnet build ateliers-ai-mcp-stdio.slnx --configuration ${{ env.CONFIGURATION }} --no-restore
