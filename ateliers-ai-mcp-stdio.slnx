@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/solution items/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Claude/Ateliers.Ai.Mcp.Stdio.Claude.csproj" Id="e5e7aab8-954e-4bfc-ba46-9dff747e591e" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Copilot/Ateliers.Ai.Mcp.Stdio.Copilot.csproj" Id="5cd81033-df8c-449b-91aa-111b3d3bfda0" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Cursor/Ateliers.Ai.Mcp.Stdio.Cursor.csproj" Id="26588892-9e55-4182-a1c8-046b633ec755" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio/Ateliers.Ai.Mcp.Stdio.csproj" Id="6b889e0a-6e32-4f9b-896e-85f0166c8892" />
+  </Folder>
+  <Folder Name="/src/unit tests/">
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Claude.UnitTests/Ateliers.Ai.Mcp.Stdio.Claude.UnitTests.csproj" Id="7db9c56d-b72a-4ad8-a7cf-521236ee74f7" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Copilot.UnitTests/Ateliers.Ai.Mcp.Stdio.Copilot.UnitTests.csproj" Id="aba19c1c-063d-44d4-baa5-025979bd0315" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.Cursor.UnitTests/Ateliers.Ai.Mcp.Stdio.Cursor.UnitTests.csproj" Id="0ba95338-9127-45b9-8e3f-f6a5b49d1aeb" />
+    <Project Path="src/Ateliers.Ai.Mcp.Stdio.UnitTests/Ateliers.Ai.Mcp.Stdio.UnitTests.csproj" Id="d4694990-39f7-4aa5-8a08-345897dcd6c6" />
+  </Folder>
+</Solution>
