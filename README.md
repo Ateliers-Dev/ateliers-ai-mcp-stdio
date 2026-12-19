@@ -16,7 +16,7 @@ Claude、GitHub Copilot、Cursor向けのAteliers MCPサーバー実装です。
 
 ## RestoreとBuild
 
-.NET 10 SDKが必要です。Ateliersの依存パッケージは公開Cloudflare R2 feedから取得します。RepositoryのNuGet.ConfigはFEED_PUBLIC_BASE_URI環境変数を使います。
+.NET 10 SDKが必要です。Ateliersの依存パッケージは公開Cloudflare R2 feedから認証なしで取得します。RepositoryのNuGet.Configにfeed URLを設定済みです。
 
 ```powershell
 $env:FEED_PUBLIC_BASE_URI = 'https://<public-feed-base-uri>/'
